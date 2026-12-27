@@ -100,8 +100,6 @@ API_URL = "https://your-backend-name.onrender.com"
 
 SQLite data on ephemeral hosting is lost on restart or redeploy. Use a persistent disk (set `DATABASE_PATH`) or a hosted database.
 
-## IBM integration (not implemented)
-A future watsonx Orchestrate or Assistant integration could call these REST endpoints, using the OpenAPI file at `/openapi.json`. It needs an IBM Cloud or watsonx account with suitable access and a public HTTPS backend. Add authentication first, and follow IBM's official documentation.
 
 ## Limitations
 - No authentication or roles, so anyone with access can read and change records. Use fictional data only.
