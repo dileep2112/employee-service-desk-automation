@@ -1,5 +1,11 @@
 # AI-Powered Employee Service Desk Automation Assistant
 
+**Live app:** https://employee-service-desk-automation-evt8dtotstypdbxy6ha7iz.streamlit.app/
+
+**API docs:** https://employee-service-desk-automation.onrender.com/docs
+
+The free backend may take a short while to wake up. This is a demo with no login, so please use only made-up data.
+
 ## Overview
 **Problem:** routine HR, IT and onboarding requests are slow to handle by hand.
 
@@ -76,7 +82,7 @@ python -m pytest -v
 ![Onboarding](screenshots/onboarding.png)
 
 ## Deployment
-The project is not deployed yet. These are the steps.
+The frontend runs on Streamlit Community Cloud and the backend on Render. These are the steps.
 
 ### Backend on Render
 1. Create a **Web Service** from this repository.
